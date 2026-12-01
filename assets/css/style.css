@@ -1,0 +1,229 @@
+/* Deep Midnight Blue Theme Stylesheet */
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050a18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #14244d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0084ff;
+}
+
+/* Concentric Wireframe Pattern (Radar Rings behind hero) */
+.wireframe-circles {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 132, 255, 0.15);
+  position: relative;
+}
+
+.wireframe-circles::before {
+  content: '';
+  position: absolute;
+  inset: 40px;
+  border-radius: 50%;
+  border: 1px dashed rgba(0, 210, 255, 0.2);
+}
+
+.wireframe-circles::after {
+  content: '';
+  position: absolute;
+  inset: 80px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 132, 255, 0.25);
+  box-shadow: 0 0 40px rgba(0, 132, 255, 0.1);
+}
+
+/* 3D Glossy Floating Spheres (Sesuai Referensi Gambar) */
+.floating-sphere {
+  position: absolute;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #00e5ff 0%, #0077cc 35%, #081738 75%, #030816 100%);
+  box-shadow: 
+    0 12px 28px rgba(0, 0, 0, 0.75),
+    inset 0 0 14px rgba(0, 229, 255, 0.5),
+    0 0 25px rgba(0, 132, 255, 0.25);
+  pointer-events: none;
+  animation: floatSphere 6s ease-in-out infinite alternate;
+  z-index: 20;
+}
+
+.floating-sphere-1 {
+  width: 3.5rem;
+  height: 3.5rem;
+  top: 10%;
+  left: 2%;
+  animation-duration: 6s;
+}
+
+.floating-sphere-2 {
+  width: 4rem;
+  height: 4rem;
+  top: 30%;
+  right: 2%;
+  animation-duration: 7.5s;
+  animation-delay: -2s;
+}
+
+.floating-sphere-3 {
+  width: 2.75rem;
+  height: 2.75rem;
+  bottom: 22%;
+  left: 5%;
+  animation-duration: 5.5s;
+  animation-delay: -3.5s;
+}
+
+@media (max-width: 639px) {
+  .floating-sphere-1 {
+    width: 2.25rem;
+    height: 2.25rem;
+    top: 8%;
+    left: 4%;
+  }
+
+  .floating-sphere-2 {
+    width: 2.5rem;
+    height: 2.5rem;
+    top: 26%;
+    right: 4%;
+  }
+
+  .floating-sphere-3 {
+    width: 1.85rem;
+    height: 1.85rem;
+    bottom: 18%;
+    left: 6%;
+  }
+}
+
+@keyframes floatSphere {
+  0% {
+    transform: translateY(0px) scale(1);
+  }
+  100% {
+    transform: translateY(-14px) scale(1.05);
+  }
+}
+
+/* Person Cutout Hero Blend */
+.person-hero-blend {
+  mask-image: linear-gradient(to bottom, black 82%, transparent 98%);
+  -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 98%);
+}
+
+/* Animations */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Filter Pill Button */
+.filter-pill {
+  padding: 0.45rem 1.2rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #94a3b8;
+  background-color: #0a1329;
+  border: 1px solid #152549;
+  transition: all 0.25s ease;
+}
+
+.filter-pill:hover {
+  color: #00d2ff;
+  border-color: #0084ff;
+}
+
+.filter-pill.active {
+  background-color: #0084ff;
+  color: #ffffff;
+  border-color: #0084ff;
+  box-shadow: 0 0 20px rgba(0, 132, 255, 0.4);
+}
+
+/* Project Card Bottom Area */
+.project-card-footer {
+  background-color: #ffffff;
+  color: #0f172a;
+  border-radius: 1.25rem;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0.85rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.project-card-footer .title {
+  font-weight: 800;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  color: #0f172a;
+}
+
+.project-card-footer .category {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.project-card-footer .arrow-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  background-color: #0084ff;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 132, 255, 0.4);
+  flex-shrink: 0;
+}
+
+.project-card-footer .arrow-btn:hover {
+  background-color: #006bce;
+  transform: scale(1.08);
+}

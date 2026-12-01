@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ridho Ardi | Portofolio Teknik Informatika</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              blue: '#0084ff',
+              cyan: '#00d2ff',
+              dark: '#060b19',
+              darker: '#040711',
+              card: '#0a1329',
+              border: '#152549',
+              accent: '#00e5ff'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Outfit"', '"Syne"', 'sans-serif'],
+            script: ['"Caveat"', 'cursive'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts (Outfit, Syne, Plus Jakarta Sans, Caveat) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+</head>
+
+<body class="bg-[#050a18] text-slate-100 font-sans selection:bg-brand-blue selection:text-white overflow-x-hidden">
+
+  <!-- BACKGROUND GLOW EFFECTS -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-32 left-1/4 w-[600px] h-[600px] bg-blue-600/15 rounded-full blur-[130px]"></div>
+    <div class="absolute top-[40%] right-[-100px] w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[140px]"></div>
+    <div class="absolute bottom-10 left-[-150px] w-[600px] h-[600px] bg-indigo-600/15 rounded-full blur-[150px]"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-lg bg-[#050a18]/80 border-b border-[#121f3d]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-end md:justify-center">
+
+      <!-- Desktop Nav Menu -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-wider text-slate-300 uppercase">
+        <a href="#home" class="hover:text-brand-cyan transition-colors text-white font-bold">HOME</a>
+        <a href="#about" class="hover:text-brand-cyan transition-colors">ABOUT ME</a>
+        <a href="#education" class="hover:text-brand-cyan transition-colors">EDUCATION</a>
+        <a href="#projects" class="hover:text-brand-cyan transition-colors">PROJECTS</a>
+        <a href="#contact" class="hover:text-brand-cyan transition-colors">CONTACT</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button id="mobileMenuBtn" aria-label="Buka Menu Navigasi"
+        class="md:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-slate-200 hover:border-brand-cyan transition-colors">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+        <span class="text-xs font-bold tracking-wider uppercase">MENU</span>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu"
+      class="hidden md:hidden border-b border-brand-border bg-[#070e22]/95 backdrop-blur-xl px-6 py-5 space-y-3">
+      <a href="#home"
+        class="mobile-link block py-1.5 text-sm font-semibold tracking-wider text-white uppercase">HOME</a>
+      <a href="#about"
+        class="mobile-link block py-1.5 text-sm font-semibold tracking-wider text-slate-300 hover:text-brand-cyan uppercase">ABOUT
+        ME</a>
+      <a href="#education"
+        class="mobile-link block py-1.5 text-sm font-semibold tracking-wider text-slate-300 hover:text-brand-cyan uppercase">EDUCATION</a>
+      <a href="#projects"
+        class="mobile-link block py-1.5 text-sm font-semibold tracking-wider text-slate-300 hover:text-brand-cyan uppercase">PROJECTS</a>
+      <a href="#contact"
+        class="mobile-link block py-1.5 text-sm font-semibold tracking-wider text-slate-300 hover:text-brand-cyan uppercase">CONTACT</a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT WRAPPER -->
+  <main class="relative z-10 pt-20 sm:pt-24 space-y-16 sm:space-y-24 md:space-y-32">
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-4 sm:pb-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+        <!-- Left Hero Text -->
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left">
+
+          <!-- Main Heading -->
+          <div class="space-y-2">
+            <h1
+              class="text-3xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white uppercase leading-none">
+              HAY! I'M <span class="text-white">RIDHO</span>
+            </h1>
+            <div
+              class="text-xl sm:text-4xl lg:text-5xl font-extrabold text-brand-blue uppercase tracking-tight flex flex-wrap items-center justify-center lg:justify-start gap-x-2 gap-y-1">
+              <span>I'M A</span>
+              <span class="text-brand-cyan">FRONTEND DEVELOPER</span>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0 font-normal">
+            Berfokus pada <span class="text-brand-cyan font-semibold">Frontend Web Development</span>. Website ini
+            berisi dokumentasi tugas, proyek web responsif, dan eksplorasi antarmuka yang saya kembangkan selama
+            perkuliahan.
+          </p>
+        </div>
+
+        <!-- Right Hero Visual (Persis Referensi: Cutout tanpa kotak + Striped Circle + Floating Spheres) -->
+        <div
+          class="lg:col-span-5 flex justify-center items-end relative min-h-[320px] sm:min-h-[480px] lg:min-h-[520px] overflow-hidden sm:overflow-visible">
+
+          <!-- Striped Circular Backdrop (Concentric Horizontal Lines clipped in Circle) -->
+          <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[265px] h-[265px] sm:w-[440px] sm:h-[440px] pointer-events-none z-0 flex items-center justify-center">
+            <svg class="w-full h-full" viewBox="0 0 400 400" fill="none">
+              <defs>
+                <mask id="circleStripesMask">
+                  <circle cx="200" cy="200" r="185" fill="white" />
+                </mask>
+              </defs>
+              <g mask="url(#circleStripesMask)" stroke="rgba(0, 210, 255, 0.28)" stroke-width="2.5">
+                <line x1="0" y1="20" x2="400" y2="20" />
+                <line x1="0" y1="36" x2="400" y2="36" />
+                <line x1="0" y1="52" x2="400" y2="52" />
+                <line x1="0" y1="68" x2="400" y2="68" />
+                <line x1="0" y1="84" x2="400" y2="84" />
+                <line x1="0" y1="100" x2="400" y2="100" />
+                <line x1="0" y1="116" x2="400" y2="116" />
+                <line x1="0" y1="132" x2="400" y2="132" />
+                <line x1="0" y1="148" x2="400" y2="148" />
+                <line x1="0" y1="164" x2="400" y2="164" />
+                <line x1="0" y1="180" x2="400" y2="180" />
+                <line x1="0" y1="196" x2="400" y2="196" />
+                <line x1="0" y1="212" x2="400" y2="212" />
+                <line x1="0" y1="228" x2="400" y2="228" />
+                <line x1="0" y1="244" x2="400" y2="244" />
+                <line x1="0" y1="260" x2="400" y2="260" />
+                <line x1="0" y1="276" x2="400" y2="276" />
+                <line x1="0" y1="292" x2="400" y2="292" />
+                <line x1="0" y1="308" x2="400" y2="308" />
+                <line x1="0" y1="324" x2="400" y2="324" />
+                <line x1="0" y1="340" x2="400" y2="340" />
+                <line x1="0" y1="356" x2="400" y2="356" />
+                <line x1="0" y1="372" x2="400" y2="372" />
+                <line x1="0" y1="388" x2="400" y2="388" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Glossy 3D Floating Spheres (Sesuai Referensi Gambar) -->
+          <div class="floating-sphere floating-sphere-1"></div>
+          <div class="floating-sphere floating-sphere-2"></div>
+          <div class="floating-sphere floating-sphere-3"></div>
+
+          <!-- Foto Ridho Ardi (Cutout Asli Tanpa Kotak) -->
+          <div class="relative z-10 w-full flex justify-center">
+            <img src="assets/images/profile-cutout.png?v=2" alt="Ridho Ardi"
+              class="w-auto h-[310px] sm:h-[480px] lg:h-[520px] max-w-full object-contain select-none pointer-events-none drop-shadow-[0_20px_40px_rgba(0,0,0,0.8)] person-hero-blend">
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-stretch">
+
+        <!-- Left: Image Card with Matching Proportion -->
+        <div class="lg:col-span-5 flex relative self-stretch">
+
+          <!-- Concentric Ring Graphic -->
+          <div
+            class="hidden sm:block absolute -left-10 -bottom-8 w-52 h-52 rounded-full border border-brand-cyan/20 pointer-events-none">
+            <div class="absolute inset-3 rounded-full border border-dashed border-brand-cyan/30"></div>
+          </div>
+
+          <div
+            class="relative w-full h-full min-h-[320px] sm:min-h-[420px] rounded-3xl p-3 sm:p-3.5 bg-gradient-to-b from-[#12234e] to-[#0a142c] border border-brand-border shadow-2xl flex flex-col justify-between">
+            <div
+              class="w-full h-full rounded-2xl overflow-hidden relative bg-gradient-to-b from-[#0e1d3e] via-[#09142c] to-[#050b1a] flex items-end justify-center">
+
+              <!-- Subtle glow behind head -->
+              <div
+                class="absolute top-16 left-1/2 -translate-x-1/2 w-48 h-48 bg-brand-blue/25 rounded-full blur-2xl pointer-events-none">
+              </div>
+
+              <!-- Foto Cutout (Menyatu dengan warna kartu tanpa kotak putih) -->
+              <img src="assets/images/profile-cutout.png?v=2" alt="Ridho Ardi"
+                class="w-full h-full max-h-[360px] sm:max-h-none object-cover object-top opacity-95 drop-shadow-[0_15px_30px_rgba(0,0,0,0.8)]">
+
+              <!-- Bottom gradient vignette -->
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-[#050b1a] via-transparent to-transparent opacity-60 pointer-events-none">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6 text-left">
+          <!-- Section Tag -->
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-blue/10 border border-brand-blue/30 text-brand-cyan text-xs font-semibold tracking-wider uppercase">
+            <span>ABOUT ME</span>
+          </div>
+
+          <!-- Section Heading -->
+          <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold uppercase tracking-tight text-white leading-tight">
+            PASSIONATE ABOUT <span class="text-brand-cyan">FRONTEND WEB</span> DEVELOPMENT
+          </h2>
+
+          <!-- Description Paragraph -->
+          <div class="space-y-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+            <p>
+              Halo! Saya adalah mahasiswa <span class="text-brand-cyan font-semibold">Teknik Informatika</span> yang
+              memiliki ketertarikan mendalam pada dunia pengembangan web, khususnya di ranah <span
+                class="text-white font-semibold">Frontend Development</span>.
+            </p>
+            <p class="text-slate-400 text-sm">
+              Saya sangat menikmati proses menerjemahkan ide konsep dan rancangan visual menjadi antarmuka website yang
+              nyata, interaktif, dan responsif. Bagi saya, frontend adalah titik temu yang menyenangkan antara estetika
+              desain dan logika pemrograman komputasi.
+            </p>
+          </div>
+
+          <!-- Fokus & Minat Frontend (Hanya Responsive Design & Interactive Web) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-brand-card/80 border border-brand-border">
+              <div class="text-brand-blue mb-2">
+                <i data-lucide="smartphone" class="w-5 h-5"></i>
+              </div>
+              <h4 class="text-xs font-bold text-white uppercase tracking-wider">Responsive Design</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-normal">Tata letak adaptif yang nyaman diakses di
+                smartphone, tablet, maupun desktop.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-brand-card/80 border border-brand-border">
+              <div class="text-emerald-400 mb-2">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <h4 class="text-xs font-bold text-white uppercase tracking-wider">Interactive Web</h4>
+              <p class="text-[11px] text-slate-400 mt-1 leading-normal">Membangun pengalaman navigasi yang dinamis
+                menggunakan JavaScript.</p>
+            </div>
+          </div>
+
+          <!-- CTA Button -->
+          <div class="pt-2">
+            <a href="#projects"
+              class="w-full sm:w-auto justify-center px-7 py-3 rounded-full bg-brand-blue hover:bg-blue-500 text-white text-xs font-bold tracking-wider uppercase inline-flex items-center gap-2 shadow-[0_0_20px_rgba(0,132,255,0.4)] transition-all hover:scale-105">
+              <span>JELAJAHI PROYEK</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. MY EDUCATION SECTION -->
+    <section id="education" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div
+        class="rounded-3xl bg-gradient-to-br from-[#0a1329]/95 via-[#071024]/95 to-[#050a18]/95 border border-brand-border/80 p-6 sm:p-12 lg:p-14 relative overflow-hidden shadow-2xl">
+
+        <!-- Subtle Background Accent Glow -->
+        <div
+          class="absolute -right-24 -top-24 w-96 h-96 bg-brand-blue/15 rounded-full blur-[120px] pointer-events-none">
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+
+          <!-- Left: Heading & Education Timeline -->
+          <div class="lg:col-span-7 space-y-6 sm:space-y-8 text-left">
+            <div class="space-y-3 sm:space-y-4">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-blue/10 border border-brand-blue/30 text-brand-cyan text-xs font-semibold tracking-wider uppercase">
+                <span>ACADEMIC JOURNEY</span>
+              </div>
+
+              <!-- Single-line Heading -->
+              <h2
+                class="font-display text-2xl sm:text-4xl lg:text-5xl font-black uppercase tracking-tight leading-tight text-white">
+                MY <span class="text-brand-cyan">EDUCATION</span>
+              </h2>
+            </div>
+
+            <!-- Education Entries -->
+            <div class="space-y-6 pt-2">
+              <!-- Entry 1: Kuliah -->
+              <div class="border-l-2 border-brand-cyan/60 pl-5 space-y-1.5">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h3 class="text-base sm:text-lg font-bold text-white">
+                    UIN Sultan Maulana Hasanuddin
+                  </h3>
+                  <span class="text-xs sm:text-sm font-mono font-semibold text-brand-cyan">
+                    (2022 - Sekarang)
+                  </span>
+                </div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+                  S1 Teknik Informatika
+                </p>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  Mendalami pemrograman web, struktur data, dan berfokus pada pengembangan antarmuka frontend yang
+                  modern serta responsif.
+                </p>
+              </div>
+
+              <!-- Entry 2: Sekolah Menengah -->
+              <div class="border-l-2 border-brand-border pl-5 space-y-1.5">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h3 class="text-base sm:text-lg font-bold text-white">
+                    Pon-Pes Daarul Falah
+                  </h3>
+                  <span class="text-xs sm:text-sm font-mono font-semibold text-slate-400">
+                    (2019 - 2022)
+                  </span>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                  Mempelajari dasar-dasar teknologi informasi, logika komputasi, dan membangun fondasi awal ketertarikan
+                  di bidang pengembangan website.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Profile Cutout with Circular Backdrop (Posisi Kanan Sesuai Permintaan) -->
+          <div class="lg:col-span-5 flex justify-center items-end relative min-h-[280px] sm:min-h-[430px]">
+            <!-- Solid Gradient Circle Backdrop (Mengikuti Tema Biru/Cyan Project) -->
+            <div
+              class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[220px] h-[220px] sm:w-[340px] sm:h-[340px] rounded-full bg-gradient-to-tr from-brand-blue via-[#0099ff] to-brand-cyan shadow-[0_0_70px_rgba(0,132,255,0.4)] pointer-events-none z-0">
+            </div>
+
+            <!-- Subtle Outer Ring -->
+            <div
+              class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] sm:w-[380px] sm:h-[380px] rounded-full border border-brand-cyan/25 pointer-events-none z-0">
+            </div>
+
+            <!-- Foto Ridho Ardi (Cutout dari Project) -->
+            <div class="relative z-10 w-full flex justify-center">
+              <img src="assets/images/profile-cutout.png?v=2" alt="Ridho Ardi - Education"
+                class="w-auto h-[275px] sm:h-[420px] max-w-full object-contain select-none pointer-events-none drop-shadow-[0_18px_35px_rgba(0,0,0,0.75)] person-hero-blend">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. RECENT PROJECTS SECTION -->
+    <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-5 sm:gap-6">
+        <div>
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-blue/10 border border-brand-blue/30 text-brand-cyan text-xs font-semibold tracking-wider uppercase mb-3">
+            <span>MY WORK</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white uppercase">
+            RECENT PROJECT
+          </h2>
+        </div>
+
+        <!-- Filter Pill Tabs -->
+        <div class="flex flex-wrap gap-2" id="projectFilter">
+          <button data-filter="all" class="filter-pill active">SEMUA (2)</button>
+          <button data-filter="web" class="filter-pill">WEB APPLICATION</button>
+        </div>
+      </div>
+
+      <!-- Project Showcase Stack (First & Second Project Editorial Concept) -->
+      <div class="space-y-10" id="projectsContainer">
+        <!-- Kartu proyek di-render secara dinamis oleh assets/js/script.js -->
+      </div>
+
+    </section>
+
+    <!-- 5. CONTACT SECTION (Konsep Referensi: Foto Bulat + Contact Me + Thank You) -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div
+        class="rounded-3xl bg-gradient-to-r from-[#091535] via-[#0b1b44] to-[#070e24] border border-brand-border p-6 sm:p-12 lg:p-14 text-white relative overflow-hidden shadow-2xl">
+
+        <!-- Glow circles -->
+        <div class="absolute -right-16 -bottom-16 w-80 h-80 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="absolute -left-16 -top-16 w-80 h-80 bg-brand-cyan/15 rounded-full blur-3xl pointer-events-none">
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
+
+          <!-- Left: Foto Lingkaran + Contact Me List -->
+          <div class="lg:col-span-7 flex flex-col sm:flex-row items-center gap-6 sm:gap-10">
+
+            <!-- Foto Profil Bulat (Menggunakan Foto Project) -->
+            <div class="flex flex-col items-center gap-3 shrink-0">
+              <div
+                class="w-36 h-36 sm:w-48 sm:h-48 rounded-full bg-gradient-to-tr from-[#0d1d42] via-[#0a2351] to-brand-blue/35 border-2 border-brand-cyan/40 shadow-[0_0_40px_rgba(0,132,255,0.28)] overflow-hidden flex items-end justify-center relative">
+                <img src="assets/images/profile-cutout.png?v=2" alt="Ridho Ardi"
+                  class="w-full h-full object-cover object-top scale-105">
+              </div>
+              <span class="text-xs font-bold tracking-[0.2em] text-slate-300 uppercase">
+                RIDHO ARDI
+              </span>
+            </div>
+
+            <!-- Contact Info (Nomor Telepon, GitHub, Email) -->
+            <div class="space-y-4 text-center sm:text-left w-full sm:w-auto">
+              <h3 class="font-display text-xl sm:text-2xl font-black tracking-wider text-brand-cyan uppercase">
+                CONTACT ME
+              </h3>
+
+              <div class="inline-flex flex-col items-start space-y-3 mx-auto sm:mx-0 text-left">
+                <!-- Nomor Telepon -->
+                <a href="tel:+6281234567890" class="flex items-center gap-3 sm:gap-3.5 group">
+                  <span
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#050a18] group-hover:bg-brand-cyan flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.2)] transition-all shrink-0">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                  </span>
+                  <span
+                    class="text-xs sm:text-sm font-semibold text-slate-200 group-hover:text-brand-cyan transition-colors">
+                    +62 852-1220-5462
+                  </span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/ridhoardi" target="_blank" class="flex items-center gap-3 sm:gap-3.5 group">
+                  <span
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#050a18] group-hover:bg-brand-cyan flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.2)] transition-all shrink-0">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                    </svg>
+                  </span>
+                  <span
+                    class="text-xs sm:text-sm font-semibold text-slate-200 group-hover:text-brand-cyan transition-colors break-all">
+                    github.com/ridhoardinugroho
+                  </span>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:ridho.ardi@example.com" class="flex items-center gap-3 sm:gap-3.5 group">
+                  <span
+                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#050a18] group-hover:bg-brand-cyan flex items-center justify-center shadow-[0_0_15px_rgba(255,255,255,0.2)] transition-all shrink-0">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                  </span>
+                  <span
+                    class="text-xs sm:text-sm font-semibold text-slate-200 group-hover:text-brand-cyan transition-colors break-all">
+                    ridhonugrohoardi@gmail.com
+                  </span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Big Stacked THANK YOU 2026 (2026 di tengah bawah THANK YOU) -->
+          <div class="lg:col-span-5 flex justify-center select-none pt-2 lg:pt-0">
+            <h2
+              class="font-display text-4xl sm:text-6xl xl:text-7xl font-black tracking-tight uppercase leading-[0.92] text-white text-center">
+              THANK YOU<br>
+              <span class="text-brand-cyan">2026</span>
+            </h2>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-16 sm:mt-28 border-t border-brand-border/60 bg-[#040816] py-8 sm:py-10 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-center text-center">
+      <p class="text-slate-500">© 2026 Ridho Ardi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div id="projectModal"
+    class="fixed inset-0 z-50 hidden bg-[#03060f]/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div
+      class="relative w-full max-w-2xl bg-brand-card rounded-3xl border border-brand-border shadow-2xl overflow-hidden animate-fadeIn text-white">
+
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between p-4 sm:p-6 border-b border-brand-border gap-3">
+        <div>
+          <span id="modalCategory" class="text-xs font-bold text-brand-cyan uppercase tracking-wider">Kategori</span>
+          <h3 id="modalTitle" class="text-lg sm:text-xl font-bold mt-0.5">Judul Proyek</h3>
+        </div>
+        <button onclick="closeModal()"
+          class="w-9 h-9 rounded-full bg-[#0d1a3a] hover:bg-brand-blue border border-brand-border flex items-center justify-center text-slate-400 hover:text-white transition-colors shrink-0">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 sm:p-6 space-y-4 sm:space-y-5 max-h-[72vh] overflow-y-auto">
+        <div id="modalImage" class="w-full h-52 rounded-2xl overflow-hidden relative border border-brand-border">
+          <!-- Gambar preview proyek -->
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Deskripsi Proyek</h4>
+          <p id="modalDescription" class="text-slate-300 text-sm leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Tantangan & Solusi Teknis</h4>
+          <p id="modalChallenge" class="text-slate-300 text-sm leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Teknologi yang Digunakan</h4>
+          <div id="modalStack" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="p-4 sm:p-5 bg-[#070e24] border-t border-brand-border flex flex-wrap items-center justify-end gap-3">
+        <a id="modalGithub" href="#" target="_blank"
+          class="px-5 py-2.5 rounded-full border border-brand-border bg-brand-card hover:border-brand-blue text-xs font-bold tracking-wider uppercase flex items-center gap-2 text-slate-300 hover:text-white">
+          <i data-lucide="github" class="w-4 h-4"></i> Repository
+        </a>
+        <a id="modalDemo" href="#" target="_blank"
+          class="px-6 py-2.5 rounded-full bg-brand-blue hover:bg-blue-500 text-xs font-bold tracking-wider uppercase flex items-center gap-2 text-white shadow-[0_0_15px_rgba(0,132,255,0.4)]">
+          <i data-lucide="external-link" class="w-4 h-4"></i> Live Demo
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast"
+    class="fixed bottom-6 right-6 z-50 hidden bg-[#0a1636] text-white text-xs px-5 py-3.5 rounded-2xl shadow-2xl border border-brand-blue/50 flex items-center gap-3">
+    <i data-lucide="check-circle" class="w-4 h-4 text-brand-cyan"></i>
+    <span id="toastMsg">Berhasil!</span>
+  </div>
+
+  <!-- Script Files -->
+  <script src="assets/js/script.js?v=7"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+
+</html>
